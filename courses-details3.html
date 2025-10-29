@@ -47,58 +47,61 @@
         </div>
     </div>
 
-    <div class="navbar-area nav-bg-1">
-        <div class="mobile-responsive-nav">
-            <div class="container">
-                <div class="mobile-responsive-menu">
-                    <div class="logo">
-                        <a href="index-5.html">
-                            <img src="assets/images/logo.png" class="main-logo" lt="logo">
-                            <img src="assets/images/white-logo.png" class="white-logo" alt="logo">
-                        </a>
-                    </div>
-                </div>
-            </div>
-        </div>
-        <div class="desktop-nav">
-            <div class="container">
-                <nav class="navbar navbar-expand-md navbar-light">
-                    <a class="navbar-brand" href="index.html">
-                        <img src="assets/images/white-logo.png" alt="logo">
-                    </a>
-                    <div class="collapse navbar-collapse mean-menu" id="navbarSupportedContent">
-                        <ul class="navbar-nav ms-auto">
-                            <li class="nav-item">
-                                <a href="index-5.html" class="nav-link ">
-                                    Home
-                                </a>
+<div class="navbar-area nav-bg-2">
+<div class="mobile-responsive-nav">
+<div class="container">
+<div class="mobile-responsive-menu">
+<div class="logo">
+<a href="index-5.html">
+<img src="assets/images/logo.png" class="main-logo" lt="logo">
+<img src="assets/images/white-logo.png" class="white-logo" alt="logo">
+</a>
+</div>
+</div>
+</div>
+</div>
 
-                            </li>
-                            <li class="nav-item">
-                                <a href="contact-us.html" class="nav-link">Contact Us</a>
-                            </li>
-                        </ul>
-                        <div class="others-options">
-                            <div class="icon">
-                                <i class="ri-menu-3-fill" data-bs-toggle="modal" data-bs-target="#sidebarModal"></i>
-                            </div>
-                        </div>
-                    </div>
-                </nav>
-            </div>
-        </div>
-        <div class="others-option-for-responsive">
-            <div class="container">
-                <div class="dot-menu">
-                    <div class="inner">
-                        <div class="icon">
-                            <i class="ri-menu-3-fill" data-bs-toggle="modal" data-bs-target="#sidebarModal"></i>
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </div>
+
+<div class="desktop-nav">
+<div class="container-fluid">
+<nav class="navbar navbar-expand-md navbar-light">
+<a class="navbar-brand" href="index-5.html">
+<img src="assets/images/logo.png" class="main-logo" alt="logo">
+<img src="assets/images/white-logo.png" class="white-logo" alt="logo">
+</a>
+<div class="collapse navbar-collapse mean-menu" id="navbarSupportedContent">
+<ul class="navbar-nav ms-auto">
+<li class="nav-item">
+<a href="./index-5.html" class="nav-link  active">
+Home
+</li>
+
+<li class="nav-item">
+<a href="contact-us.html" class="nav-link">Contact</a>
+</li>
+</ul>
+<div class="others-options">
+<div class="icon">
+<i class="ri-menu-3-fill" data-bs-toggle="modal" data-bs-target="#sidebarModal"></i>
+</div>
+</div>
+</div>
+</nav>
+</div>
+</div>
+
+<div class="others-option-for-responsive">
+<div class="container">
+<div class="dot-menu">
+<div class="inner">
+<div class="icon">
+<i class="ri-menu-3-fill" data-bs-toggle="modal" data-bs-target="#sidebarModal"></i>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
 
 
     <div class="sidebarModal modal right fade" id="sidebarModal" tabindex="-1" role="dialog">
@@ -720,6 +723,45 @@
     <script src="assets/js/ajaxchimp.min.js"></script>
 
     <script src="assets/js/custom.js"></script>
+
+<script>
+                var url = 'https://wati-integration-prod-service.clare.ai/v2/watiWidget.js?82949';
+                var s = document.createElement('script');
+                s.type = 'text/javascript';
+                s.async = true;
+                s.src = url;
+                var options = {
+                "enabled":true,
+                "chatButtonSetting":{
+                    "backgroundColor":"#00e785",
+                    "ctaText":"Chat with us",
+                    "borderRadius":"25",
+                    "marginLeft": "0",
+                    "marginRight": "20",
+                    "marginBottom": "20",
+                    "ctaIconWATI":false,
+                    "position":"right"
+                },
+                "brandSetting":{
+                    "brandName":"Highdeotech Pvt Ltd",
+                    "brandSubTitle":"undefined",
+                    "brandImg":"https://www.wati.io/wp-content/uploads/2023/04/Wati-logo.svg",
+                    "welcomeText":"Hi there!\nHow can I help you?",
+                    "messageText":"Hello, %0A I have a question about the cource",
+                    "backgroundColor":"#00e785",
+                    "ctaText":"Chat with us",
+                    "borderRadius":"25",
+                    "autoShow":false,
+                    "phoneNumber":"917666353945"
+                }
+                };
+                s.onload = function() {
+                    CreateWhatsappChatWidget(options);
+                };
+                var x = document.getElementsByTagName('script')[0];
+                x.parentNode.insertBefore(s, x);
+  </script>
+
 </body>
 
 <!-- Mirrored from templates.hibootstrap.com/sanu/default/courses-details.html by HTTrack Website Copier/3.x [XR&CO'2014], Thu, 02 Nov 2023 10:02:06 GMT -->
