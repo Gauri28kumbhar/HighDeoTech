@@ -7,31 +7,83 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
 <link rel="stylesheet" href="assets/css/bootstrap.min.css">
-
 <link rel="stylesheet" href="assets/css/meanmenu.css">
-
 <link rel="stylesheet" href="assets/css/owl.carousel.min.css">
-
 <link rel="stylesheet" href="assets/css/owl.theme.default.min.css">
-
 <link rel="stylesheet" href="assets/css/magnific-popup.css">
-
 <link rel="stylesheet" href="assets/css/flaticon.css">
-
 <link rel="stylesheet" href="assets/css/remixicon.css">
-
 <link rel="stylesheet" href="assets/css/odometer.min.css">
-
 <link rel="stylesheet" href="assets/css/aos.css">
-
 <link rel="stylesheet" href="assets/css/style.css">
-
 <link rel="stylesheet" href="assets/css/dark.css">
-
 <link rel="stylesheet" href="assets/css/responsive.css">
 <link rel="icon" type="image/png" href="assets/images/favicon.png">
 <title>HIGHDEOTECH PVT. LTD. - Mobile App Development Guide</title>
+
+<style>
+/* Custom CSS for the "Why Choose Us" section to match the card design */
+.app-feature-card {
+    background-color: #fff; /* Added background color */
+    padding: 25px;
+    border-radius: 10px;
+    height: 100%;
+    text-align: left;
+    transition: all 0.3s ease-in-out;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.05);
+    border: 1px solid #f0f0f0;
+}
+.app-feature-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.1);
+}
+.app-feature-card h4 {
+    font-size: 18px;
+    font-weight: 600;
+    color: #333;
+    margin-bottom: 10px;
+}
+.app-feature-card p {
+    font-size: 14px;
+    color: #666;
+    line-height: 1.6;
+}
+
+/* Styling for the list section above "Why Choose Us" (Reused for AI/ML Intro) */
+.app-development-features {
+    padding-top: 50px;
+    padding-bottom: 50px;
+    background-color: #f9f9f9;
+}
+.app-development-features .text-content {
+    padding: 30px;
+    background-color: #fff;
+    border-radius: 8px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.05);
+}
+.app-development-features .text-content h4 {
+    font-size: 18px;
+    font-weight: 700;
+    color: #00bcd4;
+    margin-bottom: 5px;
+}
+.app-development-features .text-content p {
+    font-size: 15px;
+    color: #555;
+    margin-bottom: 15px;
+}
+.app-development-features .image-side {
+    text-align: center;
+    padding: 20px;
+}
+.app-development-features .image-side img {
+    max-width: 100%;
+    height: auto;
+    border-radius: 8px;
+}
+</style>
 </head>
+
 <body>
 
 <div class="preloader-area">
@@ -50,14 +102,13 @@
 <div class="mobile-responsive-menu">
 <div class="logo">
 <a href="index-5.html">
-<img src="assets/images/logo.png" class="main-logo" lt="logo">
+<img src="assets/images/logo.png" class="main-logo" alt="logo">
 <img src="assets/images/white-logo.png" class="white-logo" alt="logo">
 </a>
 </div>
 </div>
 </div>
 </div>
-
 
 <div class="desktop-nav">
 <div class="container-fluid">
@@ -69,11 +120,8 @@
 <div class="collapse navbar-collapse mean-menu" id="navbarSupportedContent">
 <ul class="navbar-nav ms-auto">
 <li class="nav-item">
-<a href="./index-5.html" class="nav-link  active">
-Home
-</a>
+<a href="./index-5.html" class="nav-link active">Home</a>
 </li>
-
 <li class="nav-item">
 <a href="contact-us.html" class="nav-link">Contact</a>
 </li>
@@ -87,20 +135,7 @@ Home
 </nav>
 </div>
 </div>
-
-<div class="others-option-for-responsive">
-<div class="container">
-<div class="dot-menu">
-<div class="inner">
-<div class="icon">
-<i class="ri-menu-3-fill" data-bs-toggle="modal" data-bs-target="#sidebarModal"></i>
 </div>
-</div>
-</div>
-</div>
-</div>
-</div>
-
 
 <div class="sidebarModal modal right fade" id="sidebarModal" tabindex="-1" role="dialog">
 <div class="modal-dialog" role="document">
@@ -113,7 +148,7 @@ Home
 </a>
 <div class="sidebar-content">
 <h3>About Us</h3>
-<p>HighDeoTech PVT LTD  delivers creative and scalable digital solutions that help businesses grow, transform, and succeed.</p>
+<p>HighDeoTech PVT LTD delivers creative and scalable digital solutions that help businesses grow, transform, and succeed.</p>
 <div class="sidebar-btn">
 <a href="contact.html" class="default-btn">Let’s Talk</a>
 </div>
@@ -122,68 +157,22 @@ Home
 <h3>Contact Information</h3>
 <ul class="info-list">
 <li><i class="ri-phone-fill"></i> <a href="tel:9901234567">+91 9270197975</a></li>
-<li><i class="ri-mail-line"></i><a href="https://templates.hibootstrap.com/cdn-cgi/l/email-protection#721a171e1e1d3201131c075c111d1f"><span class="__cf_email__" data-cfemail="1b737e7777745b687a756e35787476">info@highdeotech.com</span></a></li>
-<li><i class="ri-map-pin-line"></i> C-403, Ramnagari, S R No.36/8/1, Ambegaon, Pune, Maharashtra, 411046</li>
+<li><i class="ri-mail-line"></i> <a href="mailto:info@highdeotech.com">info@highdeotech.com</a></li>
+<li><i class="ri-map-pin-line"></i> C-403, Ramnagari, S R No.36/8/1, Ambegaon, Pune, Maharashtra, 411046</li>
 </ul>
 </div>
 <ul class="sidebar-social-list">
-<li>
-<a href="https://www.facebook.com/" target="_blank"><i class="flaticon-facebook"></i></a>
-</li>
-<li>
-<a href="https://www.twitter.com/" target="_blank"><i class="flaticon-twitter"></i></a>
-</li>
-<li>
-<a href="https://linkedin.com/?lang=en" target="_blank"><i class="flaticon-linkedin"></i></a>
-</li>
-<li>
-<a href="https://instagram.com/?lang=en" target="_blank"><i class="flaticon-instagram"></i></a>
-</li>
+<li><a href="https://www.facebook.com/" target="_blank"><i class="flaticon-facebook"></i></a></li>
+<li><a href="https://www.twitter.com/" target="_blank"><i class="flaticon-twitter"></i></a></li>
+<li><a href="https://linkedin.com/?lang=en" target="_blank"><i class="flaticon-linkedin"></i></a></li>
+<li><a href="https://instagram.com/?lang=en" target="_blank"><i class="flaticon-instagram"></i></a></li>
 </ul>
-<div class="contact-form">
-<h3>Ready to Get Started?</h3>
-<form id="contactForm">
-<div class="row">
-<div class="col-lg-12 col-md-6">
-<div class="form-group">
-<input type="text" name="name" class="form-control" required data-error="Please enter your name" placeholder="Your name">
-<div class="help-block with-errors"></div>
-</div>
-</div>
-<div class="col-lg-12 col-md-6">
-<div class="form-group">
-<input type="email" name="email" class="form-control" required data-error="Please enter your email" placeholder="Your email address">
-<div class="help-block with-errors"></div>
-</div>
-</div>
-<div class="col-lg-12 col-md-12">
-<div class="form-group">
-<input type="text" name="phone_number" class="form-control" required data-error="Please enter your phone number" placeholder="Your phone number">
-<div class="help-block with-errors"></div>
-</div>
-</div>
-<div class="col-lg-12 col-md-12">
-<div class="form-group">
-<textarea name="message" class="form-control" cols="30" rows="6" required data-error="Please enter your message" placeholder="Write your message..."></textarea>
-<div class="help-block with-errors"></div>
-</div>
-</div>
-<div class="col-lg-12 col-md-12">
-<button type="submit" class="default-btn">Send Message<span></span></button>
-<div id="msgSubmit" class="h3 text-center hidden"></div>
-<div class="clearfix"></div>
-</div>
-</div>
-</form>
-</div>
 </div>
 </div>
 </div>
 </div>
 
-
-<div class="page-banner-area bg-10" style="background-image: url('./assets/images/academics/Mobile-app-background'); background-size: cover; background-position: center;" >
-
+<div class="page-banner-area bg-10" style="background-image: url('./assets/images/academics/Mobile-app-background'); background-size: cover; background-position: center;">
 <div class="container">
 <div class="page-banner-content">
 <h1>Comprehensive Mobile App Development Guide</h1>
@@ -196,182 +185,190 @@ Home
 </div>
 
 
-<div class="campus-information-area pt-100 pb-70" style="">
-<div class="container" >
-<div class="row d-flex justify-content-center">
-<div class="col-lg-12" data-aos="fade-right" data-aos-easing="ease-in-sine" data-aos-duration="1300" data-aos-once="true">
+<section class="ai-ml-services pt-70 pb-100">
+    <div class="container">
+        <div class="row align-items-center mb-5">
+            <div class="col-lg-6 col-md-12" data-aos="fade-right" data-aos-duration="1200">
+                <div class="image-side text-center p-3">
+                    <img src="./assets/images/academics/Mobile-app-background" alt="AI & ML Solutions Introduction" class="img-fluid" style="height: 500px;object-fit: cover; border-radius: 8px;">
+                </div>
+            </div>
+            <div class="col-lg-6 col-md-12" data-aos="fade-left" data-aos-duration="1200">
+                <div class="text-content">
+                    <h2>Our App Deveopment Services</h2>
+                    <h4>App & Data Protection</h4>
+          <p>We build applications with **security at the core**, deploying encryption, multi-factor authentication and role-based access to safeguard user data and ensure strict compliance.</p>
+          
+                      <h4>High Performance & Maintenance</h4>
+          <p>Our apps are **fast, stable, and scalable**. We offer regular updates and ongoing maintenance to keep your app performing optimally across all hardware stacks.</p>
+          
+                      <h4>Cross Platform Access & Analytics Stack Development</h4>
+          <p>We offer **seamless consistency** with our innovative cross-platform solutions for iOS, Android and Web. Powerful real-time analytics can help you make smarter decisions and drive engagement.</p>
 
-    
-<div class="campus-content">
-<div class="campus-title">
-<h2>Core Platforms and Technologies</h2>
-<span>Mobile applications are developed for different operating systems using either native, hybrid, or cross-platform approaches.</span>
+                </div>
+            </div>
+        </div>
 
-<h3>1. Native Development (OS-Specific)</h3>
-<span>
-Applications are built specifically for a single operating system (iOS or Android), offering the best performance and access to device features.
-</span>
- 
-    <img src="./assets/images/academics/native-app-development.jpg" alt="Native Development img" class="img-fluid my-3" style="max-width: 50%; height: 20%; display: block; margin: 0 auto;">
+        
+    </div>
+</section>
+<section class="why-choose-us pt-70 pb-100">
+  <div class="container">
+    <div class="section-title text-center mb-5" data-aos="fade-up" data-aos-duration="1200">
+      <h2>Why Choose Us for Your App Development?</h2>
+      <p>Explore the features and benefits of our app development services.</p>
+    </div>
 
+        <div class="row justify-content-center g-4 mb-4">
+      <div class="col-lg-3 col-md-6" data-aos="fade-up" data-aos-delay="100">
+        <div class="app-feature-card">
+          <h4>App Security</h4>
+          <p>We implement top-priority security features to keep your app and its users safe.</p>
+        </div>
+      </div>
+      <div class="col-lg-3 col-md-6" data-aos="fade-up" data-aos-delay="200">
+        <div class="app-feature-card">
+          <h4>Performance Optimization</h4>
+          <p>Our apps are optimized for **fast performance** and smooth user experiences.</p>
+        </div>
+      </div>
+      <div class="col-lg-3 col-md-6" data-aos="fade-up" data-aos-delay="300">
+        <div class="app-feature-card">
+          <h4>App Maintenance</h4>
+          <p>We provide continuous maintenance and updates to ensure your app runs smoothly.</p>
+        </div>
+        </div>
+      <div class="col-lg-3 col-md-6" data-aos="fade-up" data-aos-delay="400">
+        <div class="app-feature-card">
+          <h4>Cross-Platform Development</h4>
+          <p>We develop apps that work seamlessly across multiple platforms.</p>
+        </div>
+      </div>
+    </div>
 
-<div class="list">
-<div class="row">
-<div class="col-lg-12">
-    <h4>iOS Development</h4>
-    <span>Uses **Swift** or **Objective-C** and the **Xcode** IDE. Swift is the modern, powerful, and easy-to-learn language for building Apple apps (iPhone, iPad, Mac).</span>
-    <br>
-    <h4>Android Development</h4>
-    <span>Uses **Kotlin** or **Java** and the **Android Studio** IDE. Kotlin is the preferred language by Google for modern Android development, known for its concise syntax.</span>
-<br>
-    <h4>SDKs (Software Development Kits)</h4>
-    <span>These are essential tools provided by Apple and Google, including libraries, debuggers, and samples, necessary to build native apps.
-</span>
-<br>
-<br>
-<h3>2. Cross-Platform & Hybrid Development</h3>
-<span>These approaches use a single codebase to build apps for multiple operating systems, saving time and resources.</span>
+        <div class="row justify-content-center g-4 mb-4">
+      <div class="col-lg-3 col-md-6" data-aos="fade-up" data-aos-delay="500">
+        <div class="app-feature-card">
+          <h4>Cloud Integration</h4>
+          <p>We provide cloud-based solutions for enhanced data access and scalability.</p>
+        </div>
+      </div>
+      <div class="col-lg-3 col-md-6" data-aos="fade-up" data-aos-delay="600">
+        <div class="app-feature-card">
+          <h4>App Analytics</h4>
+          <p>We integrate analytics to track user behavior and optimize your app's performance.</p>
+        </div>
+      </div>
+      <div class="col-lg-3 col-md-6" data-aos="fade-up" data-aos-delay="700">
+        <div class="app-feature-card">
+          <h4>End-to-End Security</h4>
+          <p>We prioritize user safety by implementing industry-leading encryption, multi-factor authentication, and regular security audits to safeguard your app from threats.</p>
+        </div>
+      </div>
+      <div class="col-lg-3 col-md-6" data-aos="fade-up" data-aos-delay="800">
+        <div class="app-feature-card">
+          <h4>High-Performance Apps</h4>
+          <p>Our development approach ensures fast, responsive, and scalable apps optimized for user experience and device compatibility across all platforms.</p>
+        </div>
+      </div>
+    </div>
 
-<img src="./assets/images/academics/Cross-Platform-Development.jpg" alt="Cross-Platform" class="img-fluid my-3" style="max-width: 50%; height: auto; display: block; margin: 0 auto;">
-<h4>Frameworks</h4>
- <span>Frameworks like Flutter(Dart),React Native(JavaScript), or Xamarin (C#) are used. These translate the single codebase into native-like experiences on both iOS and Android.</span>
-<br>
+        <div class="row justify-content-center g-4">
+      <div class="col-lg-3 col-md-6" data-aos="fade-up" data-aos-delay="900">
+        <div class="app-feature-card">
+          <h4>Seamless Maintenance</h4>
+          <p>We offer ongoing support and maintenance, providing regular updates and performance improvements to keep your app running smoothly at all times.</p>
+        </div>
+      </div>
+      <div class="col-lg-3 col-md-6" data-aos="fade-up" data-aos-delay="1000">
+        <div class="app-feature-card">
+          <h4>Cross-Platform Solutions</h4>
+          <p>Our expertise in cross-platform development allows you to launch on iOS, Android, and web, maximizing your reach and user engagement.</p>
+        </div>
+      </div>
+      <div class="col-lg-3 col-md-6" data-aos="fade-up" data-aos-delay="1100">
+        <div class="app-feature-card">
+          <h4>Cloud Integration</h4>
+          <p>We integrate powerful cloud solutions, hosting user data storage, back-end services, and networking, to meet the dynamic needs of your app users.</p>
+        </div>
+        </div>
+      <div class="col-lg-3 col-md-6" data-aos="fade-up" data-aos-delay="1200">
+        <div class="app-feature-card">
+          <h4>Data-Driven Insights</h4>
+          <p>With advanced analytics integrated, you'll tap key usage metrics, optimize engagement, and make data-driven decisions to enhance your app's performance.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
 
-    <h4>Hybrid Technologies</h4>
-    <span>Technologies like Ionic or Cordova use web technologies (HTML, CSS, JavaScript) wrapped in a native container (WebView) to deliver a mobile app.</span>
-
-<br>
-    <h4>APIs (Application Programming Interfaces)</h4>
-    <span>Mobile apps use APIs to communicate with back-end servers for data retrieval, storage, and processing (e.g., user authentication, product catalogs).</span>
-</div>
-<br>
-
-<div class="col-lg-12">
-    
-    <h3>Essential App Components</h3>
-    <span>For a mobile app to be functional and distributable, it requires the following:</span>
-<!-- <img src="./assets/images/academics/App-Components.png" alt="Essential App components" class="img-fluid my-3" style="max-width: 50%; height: auto; display: block; margin: 0 auto;"> -->
-<br>
-    <h4>User Interface (UI) and User Experience (UX)</h4>
-    <span>Designing intuitive screens, navigation, and interactions tailored for touch devices, adhering to platform-specific design guidelines (Material Design for Android, Human Interface Guidelines for iOS).</span>
-<br>
-
-    <h4>Backend Infrastructure</h4>
-    <span>Cloud services (**AWS, Firebase, Azure**) or custom servers for data storage, server logic, and user management.</span>
-<br>
-
-    <h4>App Store Submission</h4>
-    <span>The process of packaging, signing, and submitting the app to the Apple App Store or Google Play Store for distribution to users.</span>
-<br>
-
- <h4>Push Notifications</h4>
-<span>A key feature allowing the app to send timely alerts and information to the user's device even when the app is closed.</span>
-<br>
-<h4>Offline Capabilities</h4>
-<span>Implementing local databases or caching to allow the app to function or display data even when the device has no network connection.</span>
-<br>
-
-<h4>Device Integration</h4>
-<span>Utilizing device-specific features like the camera, GPS, gyroscope, biometrics (Face ID/Fingerprint), and local storage.</span>
-<br>
-
-    <h3>Key Development Principles</h3>
-    <span><strong>Performance and Optimization:</strong> Ensuring the app is fast, responsive, and consumes minimal battery power and memory.</span>
-<br>
-    <span><strong>Security and Privacy:</strong> Protecting user data, handling permissions correctly, and securing network communication (HTTPS).</span>
-<br>
-    <span><strong>Continuous Integration/Continuous Delivery (CI/CD):</strong> Automating the build, testing, and deployment pipeline for faster and more reliable releases.
-</span>
-<br>
-    <span><strong>Testing:</strong> Thoroughly testing the app on various devices, screen sizes, and operating system versions (unit tests, UI tests, beta testing).</span>
-<br>
-    <span><strong>Monetization Strategy:</strong> Deciding on a business model (e.g., in-app purchases, subscriptions, ads) and integrating the necessary SDKs.</span>
-<br>
-    <span><strong>Version Control:</strong> Using systems like Git to track changes in your code and collaborate with others.</span>
-<br>
-<br>
-    <span>If you're starting, focus on mastering one platform's core language (Swift or Kotlin) or a cross-platform framework (Flutter or React Native). This video provides an introduction to Flutter, a powerful framework for multi-platform development: <a href="https://www.youtube.com/watch?v=fq4Nq0Mh_yQ">Flutter for Beginners - YouTube.
-</a></span>
-
-</div>
-</div>
-</div>
-
-</div>
-</div>
-
-</div>
-</div>
-</div>
 
 <div class="footer-area pt-100 pb-70">
-    <div class="container">
+  <div class="container">
     <div class="row">
-    <div class="col-lg-4 col-sm-6">
-    <div class="footer-logo-area">
-    <a href="index-5.html"><img src="assets/images/white-logo.png" alt="Image"></a>
-    <p>HighDeoTech IT delivers innovative technology solutions, empowering businesses and serving clients globally with excellence.</p>
-    <div class="contact-list">
-    <ul>
-    <li><a href="tel:+01987655567685">+91 9270197975 / 7666353945
-    </a></li>
-    <li><a href="https://templates.hibootstrap.com/cdn-cgi/l/email-protection#8eefeae3e7e0cefdefe0fba0ebeafb"><span class="__cf_email__" data-cfemail="accdc8c1c5c2ecdfcdc2d982c9c8d9">info@highdeotech.com</span></a></li>
-    </ul>
-    </div>
-    </div>
-    </div>
-    <div class="col-lg-3 col-sm-6">
-    <div class="footer-widjet">
-    <h3>Products</h3>
-    <div class="list">
-    <ul>
-    <li><a href="courses-details4.html">College ERP</a></li>
-    <li><a href="courses-details3.html">Royal Shetkari</a></li>
-    <li><a href="courses-details5.html">Aadhar Extract</a></li>
-    <li><a href="courses-details.html">Digital Identity</a></li>
-    <li><a href="courses-details2.html">Pandharpur_Guide</a></li>
-    <li><a href="courses-details1.html">Childhood Memories</a></li>
-    </ul>
-    </div>
-    </div>
-    </div>
-    <div class="col-lg-3 col-sm-6">
-    <div class="footer-widjet">
-    <h3>Servises</h3>
-    <div class="list">
-    <ul>
-    <li><a href="campus-life.html">Web Development</a></li>
-    <li><a href="campus-life.html">Mobile App Development</a></li>
-    <li><a href="campus-life.html">E-Commerse Solutions</a></li>
-    <li><a href="campus-life.html">AI & ML Solutions</a></li>
-    <li><a href="campus-life.html">Digital Marketing</a></li>
-    <li><a href="campus-life.html">Social Media Servises</a></li>
-    </ul>
-    </div>
-    </div>
-    </div>
-    <div class="col-lg-2 col-sm-6">
-    <div class="footer-widjet">
-    <h3>Industries</h3>
-    <div class="list">
-    <ul>
-    <li><a href="academics.html">Education</a></li>
-    <li><a href="academics.html">Healthcare</a></li>
-    <li><a href="academics.html">Real Estate</a></li>
-    <li><a href="academics.html">Social Media</a></li>
-    <li><a href="academics.html">Travel & Hospitality</a></li>
-    <li><a href="academics.html">Media Innovations</a></li>
-    </ul>
-    </div>
-    </div>
-    </div>
+      <div class="col-lg-4 col-sm-6">
+        <div class="footer-logo-area">
+          <a href="index-5.html"><img src="assets/images/white-logo.png" alt="Image"></a>
+          <p>HighDeoTech IT delivers innovative technology solutions, empowering businesses and serving clients globally with excellence.</p>
+          <div class="contact-list">
+            <ul>
+              <li><a href="tel:+919270197975">+91 9270197975 / 7666353945</a></li>
+              <li><a href="#"><span>info@highdeotech.com</span></a></li>
+            </ul>
+          </div>
+        </div>
+      </div>
+      <div class="col-lg-3 col-sm-6">
+        <div class="footer-widjet">
+          <h3>Products</h3>
+          <div class="list">
+            <ul>
+              <li><a href="#">College ERP</a></li>
+              <li><a href="#">Royal Shetkari</a></li>
+              <li><a href="#">Aadhar Extract</a></li>
+              <li><a href="#">Digital Identity</a></li>
+              <li><a href="#">Pandharpur Guide</a></li>
+              <li><a href="#">Childhood Memories</a></li>
+            </ul>
+          </div>
+        </div>
+      </div>
+      <div class="col-lg-3 col-sm-6">
+        <div class="footer-widjet">
+          <h3>Services</h3>
+          <div class="list">
+            <ul>
+              <li><a href="#">Web Development</a></li>
+              <li><a href="#">Mobile App Development</a></li>
+              <li><a href="#">E-Commerce Solutions</a></li>
+              <li><a href="#">AI & ML Solutions</a></li>
+              <li><a href="#">Digital Marketing</a></li>
+              <li><a href="#">Social Media Services</a></li>
+            </ul>
+          </div>
+        </div>
+      </div>
+      <div class="col-lg-2 col-sm-6">
+        <div class="footer-widjet">
+          <h3>Industries</h3>
+          <div class="list">
+            <ul>
+              <li><a href="#">Education</a></li>
+              <li><a href="#">Healthcare</a></li>
+              <li><a href="#">Real Estate</a></li>
+              <li><a href="#">Social Media</a></li>
+              <li><a href="#">Travel & Hospitality</a></li>
+              <li><a href="#">Media Innovations</a></li>
+            </ul>
+          </div>
+        </div>
+      </div>
     </div>
     <div class="shape">
-    <img src="assets/images/shape-1.png" alt="Image">
+      <img src="assets/images/shape-1.png" alt="Image">
     </div>
-    </div>
-    </div>
-
+  </div>
+</div>
 
 <div class="copyright-area">
 <div class="container">
@@ -381,102 +378,50 @@ Applications are built specifically for a single operating system (iOS or Androi
 <div class="social-content">
 <ul>
 <li><span>Follow Us On</span></li>
-<li>
-<a href="https://www.facebook.com/share/19fKAmygQL/" target="_blank"><i class="ri-facebook-fill"></i></a>
-</li>
-<li>
-<a href="https://wa.me/7666353945" target="_blank" class="whatsapp-link"><i class="ri-whatsapp-fill"></i></a>
-</li>
-<li>
-<a href="https://www.instagram.com/highdeotech_pvt_ltd/" target="_blank"><i class="ri-instagram-line"></i></a>
-</li>
-<li>
-<a href="https://www.linkedin.com/company/highdeotech/?viewAsMember=true" target="_blank"><i class="ri-linkedin-fill"></i></a>
-</li>
+<li><a href="https://www.facebook.com/share/19fKAmygQL/" target="_blank"><i class="ri-facebook-fill"></i></a></li>
+<li><a href="https://wa.me/7666353945" target="_blank" class="whatsapp-link"><i class="ri-whatsapp-fill"></i></a></li>
+<li><a href="https://www.instagram.com/highdeotech_pvt_ltd/" target="_blank"><i class="ri-instagram-line"></i></a></li>
+<li><a href="https://www.linkedin.com/company/highdeotech/?viewAsMember=true" target="_blank"><i class="ri-linkedin-fill"></i></a></li>
 </ul>
 </div>
 </div>
 <div class="col-lg-6 col-md-8">
 <div class="copy">
-<p>© 2025 HIGHDEOTECH PRIVATE LIMITED <a href="https://hibootstrap.com/" target="_blank"></a></p>
+<p>© 2025 HIGHDEOTECH PRIVATE LIMITED</p>
 </div>
 </div>
 </div>
 </div>
 </div>
 </div>
-
 
 <div class="go-top">
 <i class="ri-arrow-up-s-line"></i>
 <i class="ri-arrow-up-s-line"></i>
 </div>
 
-
-<script data-cfasync="false" src="../../cdn-cgi/scripts/5c5dd728/cloudflare-static/email-decode.min.js"></script><script src="assets/js/jquery.min.js"></script>
-
+<script data-cfasync="false" src="../../cdn-cgi/scripts/5c5dd728/cloudflare-static/email-decode.min.js"></script>
+<script src="assets/js/jquery.min.js"></script>
 <script src="assets/js/bootstrap.bundle.min.js"></script>
-
 <script src="assets/js/jquery.meanmenu.js"></script>
-
 <script src="assets/js/owl.carousel.min.js"></script>
-
 <script src="assets/js/carousel-thumbs.min.js"></script>
-
 <script src="assets/js/jquery.magnific-popup.js"></script>
-
 <script src="assets/js/aos.js"></script>
-
 <script src="assets/js/odometer.min.js"></script>
-
 <script src="assets/js/appear.min.js"></script>
-
 <script src="assets/js/form-validator.min.js"></script>
-
 <script src="assets/js/contact-form-script.js"></script>
-
 <script src="assets/js/ajaxchimp.min.js"></script>
-
 <script src="assets/js/custom.js"></script>
 
 <script>
-                var url = 'https://wati-integration-prod-service.clare.ai/v2/watiWidget.js?82949';
-                var s = document.createElement('script');
-                s.type = 'text/javascript';
-                s.async = true;
-                s.src = url;
-                var options = {
-                "enabled":true,
-                "chatButtonSetting":{
-                    "backgroundColor":"#00e785",
-                    "ctaText":"Chat with us",
-                    "borderRadius":"25",
-                    "marginLeft": "0",
-                    "marginRight": "20",
-                    "marginBottom": "20",
-                    "ctaIconWATI":false,
-                    "position":"right"
-                },
-                "brandSetting":{
-                    "brandName":"Highdeotech Pvt Ltd",
-                    "brandSubTitle":"undefined",
-                    "brandImg":"https://www.wati.io/wp-content/uploads/2023/04/Wati-logo.svg",
-                    "welcomeText":"Hi there!\nHow can I help you?",
-                    "messageText":"Hello, %0A I have a question about the cource",
-                    "backgroundColor":"#00e785",
-                    "ctaText":"Chat with us",
-                    "borderRadius":"25",
-                    "autoShow":false,
-                    "phoneNumber":"917666353945"
-                }
-                };
-                s.onload = function() {
-                    CreateWhatsappChatWidget(options);
-                };
-                var x = document.getElementsByTagName('script')[0];
-                x.parentNode.insertBefore(s, x);
-  </script>
-  
-</body>
+  // Initialize AOS
+  AOS.init({
+    duration: 1200,
+    once: true
+  });
+</script>
 
+</body>
 </html>
