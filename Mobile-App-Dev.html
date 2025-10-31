@@ -24,14 +24,15 @@
 <style>
 /* Custom CSS for the "Why Choose Us" section to match the card design */
 .app-feature-card {
-    background-color: #fff; /* Added background color */
+    /* background-color: #fff;  */
     padding: 25px;
     border-radius: 10px;
     height: 100%;
     text-align: left;
     transition: all 0.3s ease-in-out;
     box-shadow: 0 4px 10px rgba(0, 0, 0, 0.05);
-    border: 1px solid #f0f0f0;
+    border: 1px solid #797575;
+    background-image: url(./assets/images/academics/Mobile-app-card-back.webp);
 }
 .app-feature-card:hover {
     transform: translateY(-5px);
@@ -40,12 +41,12 @@
 .app-feature-card h4 {
     font-size: 18px;
     font-weight: 600;
-    color: #333;
+  color:#104274;
     margin-bottom: 10px;
 }
 .app-feature-card p {
     font-size: 14px;
-    color: #666;
+    /* color: #666; */
     line-height: 1.6;
 }
 
@@ -53,11 +54,11 @@
 .app-development-features {
     padding-top: 50px;
     padding-bottom: 50px;
-    background-color: #f9f9f9;
+    /* background-color: #f9f9f9; */
 }
 .app-development-features .text-content {
     padding: 30px;
-    background-color: #fff;
+    /* background-color: #fff; */
     border-radius: 8px;
     box-shadow: 0 4px 15px rgba(0,0,0,0.05);
 }
@@ -69,7 +70,7 @@
 }
 .app-development-features .text-content p {
     font-size: 15px;
-    color: #555;
+  color: #555555;
     margin-bottom: 15px;
 }
 .app-development-features .image-side {
@@ -81,6 +82,42 @@
     height: auto;
     border-radius: 8px;
 }
+.row p{
+  color: #555555;
+}
+/* .app-feature-card h4{
+    color:#104274;
+} */
+
+.app-feature-card {
+  /* background: #ffffff; */
+  border: 1px solid #646060;
+  border-radius: 12px;
+  padding: 25px;
+  text-align: center;
+  height: 100%;
+  transition: all 0.3s ease;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.05);
+}
+
+.app-feature-card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+}
+
+.app-feature-card h4 {
+  color: #104274;
+  font-weight: 600;
+  margin-bottom: 12px;
+}
+
+.app-feature-card p {
+  color: #555;
+  font-size: 15px;
+  line-height: 1.6;
+}
+
+ 
 </style>
 </head>
 
@@ -175,7 +212,7 @@
 <div class="page-banner-area bg-10" style="background-image: url('./assets/images/academics/Mobile-app-background'); background-size: cover; background-position: center;">
 <div class="container">
 <div class="page-banner-content">
-<h1>Comprehensive Mobile App Development Guide</h1>
+<h1>Mobile App Development</h1>
 <ul>
 <li><a href="index-5.html">Home</a></li>
 <li>Platforms and Technologies</li>
@@ -207,29 +244,30 @@
 
                 </div>
             </div>
-        </div>
-
-        
+        </div>     
     </div>
 </section>
-<section class="why-choose-us pt-70 pb-100">
+
+
+
+<!-- <section class="why-choose-us pt-70 pb-100">
   <div class="container">
     <div class="section-title text-center mb-5" data-aos="fade-up" data-aos-duration="1200">
       <h2>Why Choose Us for Your App Development?</h2>
-      <p>Explore the features and benefits of our app development services.</p>
+      <p >Explore the features and benefits of our app development services.</p>
     </div>
 
         <div class="row justify-content-center g-4 mb-4">
       <div class="col-lg-3 col-md-6" data-aos="fade-up" data-aos-delay="100">
         <div class="app-feature-card">
-          <h4>App Security</h4>
-          <p>We implement top-priority security features to keep your app and its users safe.</p>
+          <h4 style=" color:#104274;">App Security</h4>
+          <p >We implement top-priority security features to keep your app and its users safe.</p>
         </div>
       </div>
       <div class="col-lg-3 col-md-6" data-aos="fade-up" data-aos-delay="200">
         <div class="app-feature-card">
           <h4>Performance Optimization</h4>
-          <p>Our apps are optimized for **fast performance** and smooth user experiences.</p>
+          <p>Our apps are optimized for fast performance and smooth user experiences.</p>
         </div>
       </div>
       <div class="col-lg-3 col-md-6" data-aos="fade-up" data-aos-delay="300">
@@ -300,75 +338,184 @@
       </div>
     </div>
   </div>
+</section> -->
+
+<section class="why-choose-us pt-70 pb-100">
+  <div class="container">
+    <div class="section-title text-center mb-5" data-aos="fade-up" data-aos-duration="1200">
+      <h2>Why Choose Us for Your App Development?</h2>
+      <p>Explore the features and benefits of our app development services.</p>
+    </div>
+
+    <div class="row justify-content-center g-4">
+      <!-- Card 1 -->
+      <div class="col-lg-3 col-md-6 col-sm-12" data-aos="fade-up" data-aos-delay="100">
+        <div class="app-feature-card">
+          <h4>App Security</h4>
+          <p>We implement top-priority security features to keep your app and its users safe.</p>
+        </div>
+      </div>
+
+      <!-- Card 2 -->
+      <div class="col-lg-3 col-md-6 col-sm-12" data-aos="fade-up" data-aos-delay="200">
+        <div class="app-feature-card">
+          <h4>Performance Optimization</h4>
+          <p>Our apps are optimized for fast performance and smooth user experiences.</p>
+        </div>
+      </div>
+
+      <!-- Card 3 -->
+      <div class="col-lg-3 col-md-6 col-sm-12" data-aos="fade-up" data-aos-delay="300">
+        <div class="app-feature-card">
+          <h4>App Maintenance</h4>
+          <p>We provide continuous maintenance and updates to ensure your app runs smoothly.</p>
+        </div>
+      </div>
+
+      <!-- Card 4 -->
+      <div class="col-lg-3 col-md-6 col-sm-12" data-aos="fade-up" data-aos-delay="400">
+        <div class="app-feature-card">
+          <h4>Cross-Platform Development</h4>
+          <p>We develop apps that work seamlessly across multiple platforms.</p>
+        </div>
+      </div>
+
+      <!-- Card 5 -->
+      <div class="col-lg-3 col-md-6 col-sm-12" data-aos="fade-up" data-aos-delay="500">
+        <div class="app-feature-card">
+          <h4>Cloud Integration</h4>
+          <p>We provide cloud-based solutions for enhanced data access and scalability.</p>
+        </div>
+      </div>
+
+      <!-- Card 6 -->
+      <div class="col-lg-3 col-md-6 col-sm-12" data-aos="fade-up" data-aos-delay="600">
+        <div class="app-feature-card">
+          <h4>App Analytics</h4>
+          <p>We integrate analytics to track user behavior and optimize your app's performance.</p>
+        </div>
+      </div>
+
+      <!-- Card 7 -->
+      <div class="col-lg-3 col-md-6 col-sm-12" data-aos="fade-up" data-aos-delay="700">
+        <div class="app-feature-card">
+          <h4>End-to-End Security</h4>
+          <p>We prioritize user safety by implementing encryption, multi-factor authentication, and regular audits.</p>
+        </div>
+      </div>
+
+      <!-- Card 8 -->
+      <div class="col-lg-3 col-md-6 col-sm-12" data-aos="fade-up" data-aos-delay="800">
+        <div class="app-feature-card">
+          <h4>High-Performance Apps</h4>
+          <p>Our approach ensures fast, responsive, and scalable apps optimized for all devices.</p>
+        </div>
+      </div>
+
+      <!-- Card 9 -->
+      <div class="col-lg-3 col-md-6 col-sm-12" data-aos="fade-up" data-aos-delay="900">
+        <div class="app-feature-card">
+          <h4>Seamless Maintenance</h4>
+          <p>We offer continuous updates and performance improvements to ensure smooth functionality.</p>
+        </div>
+      </div>
+
+      <!-- Card 10 -->
+      <div class="col-lg-3 col-md-6 col-sm-12" data-aos="fade-up" data-aos-delay="1000">
+        <div class="app-feature-card">
+          <h4>Cross-Platform Solutions</h4>
+          <p>Our cross-platform apps allow seamless deployment on iOS, Android, and Web.</p>
+        </div>
+      </div>
+
+      <!-- Card 11 -->
+      <div class="col-lg-3 col-md-6 col-sm-12" data-aos="fade-up" data-aos-delay="1100">
+        <div class="app-feature-card">
+          <h4>Advanced Cloud Integration</h4>
+          <p>We integrate robust cloud services to enhance scalability, speed, and performance.</p>
+        </div>
+      </div>
+
+      <!-- Card 12 -->
+      <div class="col-lg-3 col-md-6 col-sm-12" data-aos="fade-up" data-aos-delay="1200">
+        <div class="app-feature-card">
+          <h4>Data-Driven Insights</h4>
+          <p>Leverage real-time analytics to make smarter decisions and boost engagement.</p>
+        </div>
+      </div>
+    </div>
+  </div>
 </section>
 
 
 <div class="footer-area pt-100 pb-70">
-  <div class="container">
+   
+    <div class="container">
     <div class="row">
-      <div class="col-lg-4 col-sm-6">
-        <div class="footer-logo-area">
-          <a href="index-5.html"><img src="assets/images/white-logo.png" alt="Image"></a>
-          <p>HighDeoTech IT delivers innovative technology solutions, empowering businesses and serving clients globally with excellence.</p>
-          <div class="contact-list">
-            <ul>
-              <li><a href="tel:+919270197975">+91 9270197975 / 7666353945</a></li>
-              <li><a href="#"><span>info@highdeotech.com</span></a></li>
-            </ul>
-          </div>
-        </div>
-      </div>
-      <div class="col-lg-3 col-sm-6">
-        <div class="footer-widjet">
-          <h3>Products</h3>
-          <div class="list">
-            <ul>
-              <li><a href="#">College ERP</a></li>
-              <li><a href="#">Royal Shetkari</a></li>
-              <li><a href="#">Aadhar Extract</a></li>
-              <li><a href="#">Digital Identity</a></li>
-              <li><a href="#">Pandharpur Guide</a></li>
-              <li><a href="#">Childhood Memories</a></li>
-            </ul>
-          </div>
-        </div>
-      </div>
-      <div class="col-lg-3 col-sm-6">
-        <div class="footer-widjet">
-          <h3>Services</h3>
-          <div class="list">
-            <ul>
-              <li><a href="#">Web Development</a></li>
-              <li><a href="#">Mobile App Development</a></li>
-              <li><a href="#">E-Commerce Solutions</a></li>
-              <li><a href="#">AI & ML Solutions</a></li>
-              <li><a href="#">Digital Marketing</a></li>
-              <li><a href="#">Social Media Services</a></li>
-            </ul>
-          </div>
-        </div>
-      </div>
-      <div class="col-lg-2 col-sm-6">
-        <div class="footer-widjet">
-          <h3>Industries</h3>
-          <div class="list">
-            <ul>
-              <li><a href="#">Education</a></li>
-              <li><a href="#">Healthcare</a></li>
-              <li><a href="#">Real Estate</a></li>
-              <li><a href="#">Social Media</a></li>
-              <li><a href="#">Travel & Hospitality</a></li>
-              <li><a href="#">Media Innovations</a></li>
-            </ul>
-          </div>
-        </div>
-      </div>
+    <div class="col-lg-4 col-sm-6">
+    <div class="footer-logo-area">
+    <a href="index-5.html"><img src="assets/images/white-logo.png" alt="Image"></a>
+    <p>HighDeoTech IT delivers innovative technology solutions, empowering businesses and serving clients globally with excellence.</p>
+    <div class="contact-list">
+    <ul>
+    <li><a href="tel:+01987655567685">+91 9270197975 / 7666353945
+    </a></li>
+    <li><a href="https://templates.hibootstrap.com/cdn-cgi/l/email-protection#8eefeae3e7e0cefdefe0fba0ebeafb"><span class="__cf_email__" data-cfemail="accdc8c1c5c2ecdfcdc2d982c9c8d9">info@highdeotech.com</span></a></li>
+    </ul>
+    </div>
+    </div>
+    </div>
+    <div class="col-lg-3 col-sm-6">
+    <div class="footer-widjet">
+    <h3>Products</h3>
+    <div class="list">
+    <ul>
+    <li><a href="courses-details4.html">College ERP</a></li>
+    <li><a href="courses-details3.html">Royal Shetkari</a></li>
+    <li><a href="courses-details5.html">Aadhar Extract</a></li>
+    <li><a href="courses-details.html">Digital Identity</a></li>
+    <li><a href="courses-details2.html">Pandharpur_Guide</a></li>
+    <li><a href="courses-details1.html">Childhood Memories</a></li>
+    </ul>
+    </div>
+    </div>
+    </div>
+    <div class="col-lg-3 col-sm-6">
+    <div class="footer-widjet">
+    <h3>Servises</h3>
+    <div class="list">
+    <ul>
+    <li><a href="campus-life.html">Web Development</a></li>
+    <li><a href="campus-life.html">Mobile App Development</a></li>
+    <li><a href="campus-life.html">E-Commerse Solutions</a></li>
+    <li><a href="campus-life.html">AI & ML Solutions</a></li>
+    <li><a href="campus-life.html">Digital Marketing</a></li>
+    <li><a href="campus-life.html">Social Media Servises</a></li>
+    </ul>
+    </div>
+    </div>
+    </div>
+    <div class="col-lg-2 col-sm-6">
+    <div class="footer-widjet">
+    <h3>Industries</h3>
+    <div class="list">
+    <ul>
+    <li><a href="academics.html">Education</a></li>
+    <li><a href="academics.html">Healthcare</a></li>
+    <li><a href="academics.html">Real Estate</a></li>
+    <li><a href="academics.html">Social Media</a></li>
+    <li><a href="academics.html">Travel & Hospitality</a></li>
+    <li><a href="academics.html">Media Innovations</a></li>
+    </ul>
+    </div>
+    </div>
+    </div>
     </div>
     <div class="shape">
-      <img src="assets/images/shape-1.png" alt="Image">
+    <img src="assets/images/shape-1.png" alt="Image">
     </div>
-  </div>
-</div>
+    </div>
+    </div>
 
 <div class="copyright-area">
 <div class="container">
@@ -378,16 +525,24 @@
 <div class="social-content">
 <ul>
 <li><span>Follow Us On</span></li>
-<li><a href="https://www.facebook.com/share/19fKAmygQL/" target="_blank"><i class="ri-facebook-fill"></i></a></li>
-<li><a href="https://wa.me/7666353945" target="_blank" class="whatsapp-link"><i class="ri-whatsapp-fill"></i></a></li>
-<li><a href="https://www.instagram.com/highdeotech_pvt_ltd/" target="_blank"><i class="ri-instagram-line"></i></a></li>
-<li><a href="https://www.linkedin.com/company/highdeotech/?viewAsMember=true" target="_blank"><i class="ri-linkedin-fill"></i></a></li>
+<li>
+<a href="https://www.facebook.com/share/19fKAmygQL/" target="_blank"><i class="ri-facebook-fill"></i></a>
+</li>
+<li>
+<a href="https://wa.me/7666353945" target="_blank" class="whatsapp-link"><i class="ri-whatsapp-fill"></i></a>
+</li>
+<li>
+<a href="https://www.instagram.com/highdeotech_pvt_ltd/" target="_blank"><i class="ri-instagram-line"></i></a>
+</li>
+<li>
+<a href="https://www.linkedin.com/company/highdeotech/?viewAsMember=true" target="_blank"><i class="ri-linkedin-fill"></i></a>
+</li>
 </ul>
 </div>
 </div>
 <div class="col-lg-6 col-md-8">
 <div class="copy">
-<p>© 2025 HIGHDEOTECH PRIVATE LIMITED</p>
+<p>© 2025 HIGHDEOTECH PRIVATE LIMITED <a href="https://hibootstrap.com/" target="_blank"></a></p>
 </div>
 </div>
 </div>
