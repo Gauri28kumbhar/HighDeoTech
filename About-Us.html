@@ -31,6 +31,121 @@
 
 <link rel="stylesheet" href="assets/css/responsive.css">
 <link rel="icon" type="image/png" href="assets/images/favicon.png">
+
+<style>
+.counter-section {
+  background: rgb(50, 48, 48);
+  padding: 80px 0;
+  text-align: center;
+  color: #fff;
+  position: relative;
+  overflow: hidden;
+}
+.counter-section::before {
+  content: "";
+  position: absolute;
+  width: 100%;
+  height: 100%;
+  background: url('assets/images/shape-1.png') no-repeat center/cover;
+  opacity: 0.05;
+  z-index: 0;
+}
+.counter {
+  position: relative;
+  z-index: 1;
+}
+.counter-card {
+  background: rgb(43, 41, 41);
+  border-radius: 15px;
+  padding: 40px 20px;
+  margin: 15px;
+  box-shadow: 0 4px 20px rgba(255, 255, 255, 0.05);
+  transition: all 0.4s ease;
+  border: 1px solid transparent;
+}
+.counter-card:hover {
+  transform: translateY(-10px);
+  background: rgba(255, 255, 255, 0.1);
+  border: 1px solid #00e785;
+  box-shadow: 0 0 25px rgba(0, 231, 133, 0.3);
+}
+.counter-card h1 {
+  font-size: 3.5rem;
+  color: #00e785;
+  font-weight: 700;
+  margin-bottom: 10px;
+  transition: color 0.4s ease;
+}
+.counter-card p {
+  font-size: 1.1rem;
+  font-weight: 500;
+  color: #d4d4d4;
+  transition: color 0.4s ease;
+}
+.counter-card:hover h1 {
+  color: #fff;
+}
+.counter-card:hover p {
+  color: #00e785;
+}
+@media (max-width: 768px) {
+  .counter-card h1 {
+    font-size: 2.5rem;
+  }
+}
+.about-cards {
+  /* background: #1c1c1c; */
+  padding: 80px 0;
+  color: #fff;
+  text-align: center;
+  position: relative;
+}
+.about-cards .section-title {
+  margin-bottom: 50px;
+}
+.about-cards h2 {
+  /* color: #00e785; */
+  font-weight: 700;
+  font-size: 2.5rem;
+  margin-bottom: 20px;
+}
+.about-card {
+  background: #2b2b2b;
+  border-radius: 20px;
+  padding: 40px 25px;
+  margin: 20px;
+  transition: all 0.4s ease;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.2);
+  border: 1px solid transparent;
+}
+.about-card:hover {
+  transform: translateY(-10px);
+  border: 1px solid #00e785;
+  box-shadow: 0 0 25px rgba(0, 231, 133, 0.3);
+  background: rgba(255, 255, 255, 0.08);
+}
+.about-card i {
+  font-size: 3rem;
+  color: #00e785;
+  margin-bottom: 20px;
+  transition: color 0.4s ease;
+}
+.about-card:hover i {
+  color: #fff;
+}
+.about-card h4 {
+  font-size: 1.5rem;
+  font-weight: 600;
+  color: #fff;
+  margin-bottom: 15px;
+}
+.about-card p {
+  font-size: 1rem;
+  color: #c9c9c9;
+  line-height: 1.6;
+}
+</style>
+
 <title>HIGHDEOTECH PVT. LTD.</title>
 </head>
 <body>
@@ -194,69 +309,111 @@ Home
 </div>
 </div>
 
-
-
-<div class="campus-information-area pt-100 pb-70" style="">
-<div class="container" >
-<div class="row d-flex justify-content-center">
-<div class="col-lg-12" data-aos="fade-right" data-aos-easing="ease-in-sine" data-aos-duration="1300" data-aos-once="true">
-
-    
-<div class="campus-content">
-<div class="campus-title">
-<h2>Company Information</h2>
-<span> Pvt. Ltd. is a forward-thinking digital solutions company committed to helping businesses grow, transform, and thrive in the modern digital era. With a passion for innovation and excellence, we specialize in delivering creative, scalable, and performance-driven technology solutions across industries. From startups to established enterprises, we empower our clients with tools, strategies, and digital products that drive measurable <br/> 
-HighDeoTech, we believe in more than just building software—we build experiences. Our team of skilled developers, designers, strategists, and digital experts work collaboratively to craft customized solutions that align with your business goals. Whether it’s web development, mobile applications, digital branding, cloud integration, or enterprise automation, we combine creativity with cutting-edge technology to deliver impactful results.<br/>
-We thrive on challenges and are dedicated to turning complex problems into seamless digital journeys. With a strong focus on quality, security, and innovation, we ensure every project delivers long-term value and drives sustainable growth. Our client-centric approach allows us to build strong, lasting relationships based on trust, transparency, and performance. <br/>
-</span>
-
-<div class="list">
-<div class="row">
-<div class="col-lg-12">
-
-<h3>Our Vision</h3>
-<sanp>HighDeoTech Pvt. Ltd. envisions becoming a global pioneer in digital innovation and transformation.<br/>
-We aim to inspire businesses to embrace technology with confidence and creativity.
-Our goal is to build intelligent, future-ready solutions that redefine industry standards.<br/>
-We strive to be a trusted partner, guiding enterprises toward sustainable digital growth.
-We envision a world where every idea turns into a successful digital reality.<br/>
-Through continuous innovation and excellence, we seek to shape the future of technology.</sanp>
-
-<h3>Our Mission</h3>
-<span>Our mission is to deliver cutting-edge, scalable, and user-centric digital solutions that help businesses evolve, compete, and lead in the digital marketplace.</span> 
-<br>We are committed to:
-Innovating continuously by adopting the latest technologies and creative approaches.
-</br>
-Crafting meaningful digital experiences that enhance customer engagement and business performance.
-</br>
-Providing reliable partnerships, built on trust, transparency, and measurable results.
-</br>
-Empowering businesses through strategic consultation, modern platforms, and ongoing support.
-</br>
-Driving digital transformation that turns challenges into opportunities and visions into success stories.</span>
-</div>
-<div class="col-lg-12">
-
-
-<h3>What We Stand For</h3>
-<span>Innovation: Continuously evolving with new technologies to offer world-class solutions.</span>
-
-<span>Quality: Delivering excellence with every project, every time.</span>
-
-<span>Integrity: Building trusted relationships through transparency and commitment.</span>
-
-<span>Customer Success: Your growth is our priority — we succeed when you do.</span>
-
-</div>
-</div>
+<div class="container-fluid about overflow-hidden py-5">
+  <div class="container py-5">
+    <div class="row g-5">
+      <div class="col-xl-6 wow fadeInLeft" data-wow-delay="0.2s">
+        <div class="about-img rounded h-100">
+          <img
+            src="./assets/images/About-Us01 (499 kb).jpg"
+            class="img-fluid rounded h-100 w-100"
+            style="object-fit: cover;"
+            alt="About HighDeoTech Pvt. Ltd."
+          />
+          <!-- <div class="about-exp"><span>05+ Years of Excellence</span></div> -->
+        </div>
+      </div>
+      <div class="col-xl-6 wow fadeInRight" data-wow-delay="0.2s">
+        <div class="about-item">
+          <!-- <h4 class="text-primary text-uppercase">About Us</h4> -->
+          <h1>Building the Future of Digital Innovation</h1>
+          <br />
+          <p >
+            At
+            <span class="highlight"><strong> Highdeotech Pvt. Ltd.</strong></span>,
+            we craft intelligent digital solutions that empower businesses to
+            grow, transform, and lead in the modern world. Our team specializes
+            in <strong>web and app development, AI-ML, Digital Marketing, E-Commerce Solutions, cloud
+            computing, and data analytics</strong> — helping clients achieve
+            scalable, secure, and user-centric digital ecosystems.
+          </p>
+          <p >
+            We blend innovation with precision to deliver results that matter.
+            From startups to enterprises, we help organizations enhance their
+            digital presence, streamline workflows, and unlock new opportunities
+            through technology. At HighDeoTech, we don’t just develop
+            solutions — we engineer growth.
+          </p>
+        </div>
+      </div>
+    </div>
+  </div>
 </div>
 
-</div>
-</div>
+<section class="counter-section">
+  <div class="container counter">
+    <div class="row justify-content-center">
+      <div class="col-lg-4 col-md-6 col-sm-12">
+        <div class="counter-card">
+          <h1><span class="odometer" data-count="02">00</span><span class="target">+</span></h1>
+          <p>Years Of Experience</p>
+        </div>
+      </div>
+      <div class="col-lg-4 col-md-6 col-sm-12">
+        <div class="counter-card">
+          <h1><span class="odometer" data-count="30">00</span><span class="target">+</span></h1>
+          <p>Globally Satisfied Clients</p>
+        </div>
+      </div>
+      <div class="col-lg-4 col-md-6 col-sm-12">
+        <div class="counter-card">
+          <h1><span class="odometer" data-count="12">00</span><span class="target">+</span></h1>
+          <p>Employee Currently Active</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
 
-</div>
-</div>
-</div>
+<!-- New About Cards Section -->
+<section class="about-cards">
+  <div class="container">
+    <div class="section-title">
+      <h2>Why Choose HighDeoTech?</h2>
+      <p>Our mission, values, and expertise define who we are and how we deliver excellence.</p>
+    </div>
+    <div class="row justify-content-center">
+      <div class="col-lg-3 col-md-6 col-sm-12">
+        <div class="about-card">
+          <i class="ri-brain-line"></i>
+          <h4>AI-Driven Innovation</h4>
+          <p>We leverage AI and ML to automate workflows and deliver data-driven business solutions for smarter growth.</p>
+        </div>
+      </div>
+      <div class="col-lg-3 col-md-6 col-sm-12">
+        <div class="about-card">
+          <i class="ri-focus-3-line"></i>
+          <h4>Our Mission</h4>
+          <p>To empower enterprises and startups with cutting-edge technology solutions that drive digital transformation and operational excellence.</p>
+        </div>
+      </div>
+      <div class="col-lg-3 col-md-6 col-sm-12">
+        <div class="about-card">
+          <i class="ri-rocket-line"></i>
+          <h4>Our Vision</h4>
+          <p>To be a global leader in delivering reliable, future ready digital solutions that redefine how technology fuels human progress work.</p>
+        </div>
+      </div>
+      <div class="col-lg-3 col-md-6 col-sm-12">
+        <div class="about-card">
+          <i class="ri-team-line"></i>
+          <h4>Expert Team</h4>
+          <p>Our professionals bring innovation, experience, and creativity together to craft exceptional digital experiences for every client.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
 
 <div class="footer-area pt-100 pb-70">
     <div class="container">
@@ -431,6 +588,4 @@ Driving digital transformation that turns challenges into opportunities and visi
                 x.parentNode.insertBefore(s, x);
   </script>
 </body>
-
-<!-- Mirrored from templates.hibootstrap.com/sanu/default/health-care-details.html by HTTrack Website Copier/3.x [XR&CO'2014], Thu, 02 Nov 2023 10:02:10 GMT -->
 </html>

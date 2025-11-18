@@ -1924,6 +1924,11 @@ box-shadow: 0 0 45px rgba(0, 0, 0, .08);
             overflow: hidden;
         }
 
+ .about-image-container:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 6px 12px rgba(74, 32, 32, 0.15);
+        }
+
         .about-image {
             width: 130rem;
             /* Ensure the image takes up the full width of its container */
@@ -2419,7 +2424,7 @@ Courses Style
 }
 
 .description {
-  border-bottom: 1px solid #eeeeee;
+  border-bottom: 1px solid #c57070;
   padding-bottom: 30px;
   margin-bottom: 30px;
 }

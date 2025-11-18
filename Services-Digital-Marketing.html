@@ -19,6 +19,137 @@
 <link rel="stylesheet" href="assets/css/dark.css">
 <link rel="stylesheet" href="assets/css/responsive.css">
 <link rel="icon" type="image/png" href="assets/images/favicon.png">
+
+<!-- <style>
+  .marketing-card {
+    background-color: #1a1a1a;
+    padding: 25px;
+    border-radius: 12px;
+    transition: all 0.3s ease-in-out;
+    height: 100%;
+    box-shadow: 0 0 10px rgba(0,0,0,0.4);
+  }
+  .marketing-card:hover {
+    transform: translateY(-5px);
+    background-color: #212121;
+  }
+  .marketing-card .icon {
+    font-size: 35px;
+    color: #00bcd4;
+    margin-bottom: 15px;
+    display: block;
+  }
+  .marketing-card h4 {
+    color: #fff;
+    font-size: 20px;
+    font-weight: 600;
+    margin-bottom: 10px;
+  }
+  .marketing-card p {
+    color: #ccc;
+    font-size: 15px;
+    line-height: 1.6;
+  }
+</style> -->
+
+<style>
+.main {
+  padding: 80px 0;
+  /* background-color: #f8f9fa; */
+}
+
+.card {
+  background: #343131;
+  border: none;
+  border-radius: 16px;
+  padding: 30px 20px;
+  height: 100%;
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.05);
+  transition: all 0.4s ease-in-out;
+  position: relative;
+  overflow: hidden;
+}
+
+.card_content {
+  text-align: center;
+}
+
+.card_title {
+  font-size: 22px;
+  font-weight: 700;
+  color: #2278b6;
+  margin-bottom: 15px;
+  transition: color 0.3s ease;
+}
+
+.card_text p {
+  color:#fff;
+  font-size: 15px;
+  line-height: 1.7;
+  margin: 0;
+}
+
+/* ===== Hover Effects ===== */
+.card:hover {
+  transform: translateY(-10px);
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1);
+}
+
+.card:hover .card_title {
+  /* color: #0078ff; */
+}
+
+/* ===== Decorative Gradient Border Animation ===== */
+.card::before {
+  content: "";
+  position: absolute;
+  top: -2px;
+  left: -2px;
+  right: -2px;
+  bottom: -2px;
+  background: linear-gradient(45deg, #0078ff, #00c6ff, #6a11cb, #2575fc);
+  z-index: 0;
+  /* filter: blur(8px); */
+  opacity: 0;
+  transition: opacity 0.4s ease;
+  border-radius: 16px;
+}
+
+.card:hover::before {
+  opacity: 1;
+}
+
+.card_content {
+  position: relative;
+  z-index: 1;
+}
+
+/* ===== Responsive Adjustments ===== */
+@media (max-width: 991px) {
+  .card {
+    padding: 25px 15px;
+  }
+
+  .card_title {
+    font-size: 20px;
+  }
+
+  .card_text p {
+    font-size: 14px;
+  }
+}
+
+@media (max-width: 767px) {
+  .main {
+    padding: 50px 0;
+  }
+
+  .card {
+    margin-bottom: 20px;
+  }
+}
+</style>
+
 <title>HIGHDEOTECH PVT. LTD. - Digital Marketing </title>
 </head>
 
@@ -117,7 +248,7 @@
 </div>
 
 <!-- ===== Digital Marketing Services Section (from image) ===== -->
-<section class="digital-marketing-services pt-100 pb-70" >
+<!-- <section class="digital-marketing-services pt-100 pb-70" >
   <div class="container">
     <div class="section-title text-center mb-5">
       <h2 >Our Digital Marketing Services</h2>
@@ -174,39 +305,143 @@
       </div>
     </div>
   </div>
-</section>
+</section> -->
 
-<style>
-  .marketing-card {
-    background-color: #1a1a1a;
-    padding: 25px;
-    border-radius: 12px;
-    transition: all 0.3s ease-in-out;
-    height: 100%;
-    box-shadow: 0 0 10px rgba(0,0,0,0.4);
-  }
-  .marketing-card:hover {
-    transform: translateY(-5px);
-    background-color: #212121;
-  }
-  .marketing-card .icon {
-    font-size: 35px;
-    color: #00bcd4;
-    margin-bottom: 15px;
-    display: block;
-  }
-  .marketing-card h4 {
-    color: #fff;
-    font-size: 20px;
-    font-weight: 600;
-    margin-bottom: 10px;
-  }
-  .marketing-card p {
-    color: #ccc;
-    font-size: 15px;
-    line-height: 1.6;
-  }
-</style>
+
+<div class="main">
+  <div class="row mx-0">
+    <div class="col-lg-3 col-md-6 col-sm-12 mb-2">
+      <div class="card">
+        <div class="card_content">
+          <a>
+            <h2 class="card_title">Email Marketing</h2>
+          </a>
+          <div class="card_text">
+            <p>
+              Providing transactional and promotional emails, list building,
+              personalized content, and automation strategies to reach your
+              audience effectively.
+            </p>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="col-lg-3 col-md-6 col-sm-12 mb-2">
+      <div class="card">
+        <div class="card_content">
+          <a>
+            <h2 class="card_title">Banner Ads</h2>
+          </a>
+          <div class="card_text">
+            <p>
+              Creative, responsive, and actionable banner ads that increase
+              conversions and strengthen brand recognition across platforms.
+            </p>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="col-lg-3 col-md-6 col-sm-12 mb-2">
+      <div class="card">
+        <div class="card_content">
+          <a>
+            <h2 class="card_title">Performance Marketing</h2>
+          </a>
+          <div class="card_text">
+            <p>
+              Target-based campaigns with measurable outcomes like Cost Per Lead
+              (CPL), Cost Per Click (CPC), and Cost Per Acquisition (CPA).
+            </p>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="col-lg-3 col-md-6 col-sm-12 mb-2">
+      <div class="card">
+        <div class="card_content">
+          <a>
+            <h2 class="card_title">Affiliate Marketing</h2>
+          </a>
+          <div class="card_text">
+            <p>
+              Partner-based marketing models that drive sales and engagement
+              through trusted collaborations and revenue-sharing strategies.
+            </p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="row mx-0">
+    <div class="col-lg-3 col-md-6 col-sm-12 mb-2">
+      <div class="card">
+        <div class="card_content">
+          <a>
+            <h2 class="card_title">SEO Services</h2>
+          </a>
+          <div class="card_text">
+            <p>
+              Comprehensive SEO optimization to improve visibility, rankings,
+              and user engagement through on-page, off-page, and technical
+              strategies.
+            </p>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="col-lg-3 col-md-6 col-sm-12 mb-2">
+      <div class="card">
+        <div class="card_content">
+          <a>
+            <h2 class="card_title">Mobile Marketing</h2>
+          </a>
+          <div class="card_text">
+            <p>
+              Highly targeted mobile ad campaigns to reach audiences on the go,
+              ensuring maximum reach and conversion potential.
+            </p>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Empty cards (optional) to balance layout -->
+    <div class="col-lg-3 col-md-6 col-sm-12 mb-2">
+      <div class="card">
+        <div class="card_content">
+          <h2 class="card_title">Content Marketing</h2>
+          <div class="card_text">
+            <p>
+              Engaging and optimized content strategies that build trust,
+              attract traffic, and convert audiences across digital channels.
+            </p>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="col-lg-3 col-md-6 col-sm-12 mb-2">
+      <div class="card">
+        <div class="card_content">
+          <h2 class="card_title">Social Media Marketing</h2>
+          <div class="card_text">
+            <p>
+              Elevate your brand presence through strategic social campaigns,
+              influencer collaborations, and performance analytics.
+            </p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+
 
 <!-- ===== Footer ===== -->
 <div class="footer-area pt-100 pb-70">
